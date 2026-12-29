@@ -1,5 +1,7 @@
 # 台灣求生地圖
 
+> **2026-12-29 搬家了：** 新網址是 https://taiwan-survival-map.github.io/ ，程式碼在 [taiwan-survival-map/taiwan-survival-map.github.io](https://github.com/taiwan-survival-map/taiwan-survival-map.github.io)。這裡只留一頁搬家說明，不再更新，以下是搬家前的內容。
+
 網址：https://githubde1017.github.io/taiwan-survival-map/
 
 登山、戲水出事或遇到空襲時，用手機看第一個動作、最近的避難點，和要念給 119 的位置。開過一次後，沒有網路也能開。
