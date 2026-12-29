@@ -1,5 +1,7 @@
 # 台灣求生地圖
 
+網址：https://githubde1017.github.io/taiwan-survival-map/
+
 登山、戲水出事或遇到空襲時，用手機看第一個動作、最近的避難點，和要念給 119 的位置。開過一次後，沒有網路也能開。
 
 ```mermaid

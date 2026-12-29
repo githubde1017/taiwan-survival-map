@@ -41,7 +41,7 @@
 - [x] 個人約定從來沒有出現在任何網路請求裡：`npm run test:e2e`
 - [ ] 真機（iPhone、Android）開啟、定位、斷網各一次：上線後手動確認
 - [x] 官方資料下載可用，可通訊點有名稱、業者，而且在標示的縣市內：`python -m pytest tests/test_data.py -k signals`
-- [ ] 官方圖磚在公開網址載得到：上線後確認
+- [x] 官方圖磚在公開網址載得到：2026-12-29 用雲端瀏覽器開公開網址看過
 - [x] 所有測試通過：`python -m pytest -q tests && npm run test:e2e`，結果寫入 02_data/test_results.json
 
 ## 可以自行決定
